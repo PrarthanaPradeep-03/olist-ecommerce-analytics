@@ -81,5 +81,5 @@ screenshots/  dashboard images
 Data cleaning and validation, exploratory analysis, relational database design (keys, views), T-SQL (joins, CTEs, subqueries, window functions), data modelling (date and state dimensions), DAX measures, dashboard design, KPI definition and business storytelling.
 
 ## Author
-**Prarthana Pradeep**, Bengaluru, India
+**Prarthana Pradeep**
 GitHub: [PrarthanaPradeep-03](https://github.com/PrarthanaPradeep-03)
